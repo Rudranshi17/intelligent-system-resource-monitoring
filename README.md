@@ -97,7 +97,7 @@ Dataset-wide validation is pending.
 
     intelligent-system-resource-monitoring/
     ├── notebooks/
-    │   └── 01_data_inspection.ipynb
+    │   └── 01-data-inspection.ipynb
     ├── README.md
     ├── .gitignore
     └── LICENSE
